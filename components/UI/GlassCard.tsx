@@ -23,13 +23,13 @@ export default function GlassCard({
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.5, ease: "easeOut" }}
       className={cn(
-        "glass-panel rounded-2xl p-6 border border-glassBorder relative overflow-hidden",
-        hoverEffect && "glass-card-hover",
+        "glass-surface rounded-2xl p-6 border border-glassBorder relative overflow-hidden",
+        hoverEffect && "glass-surface-interactive",
         className
       )}
       {...props}
     >
-      {/* Subtle top subtle highlight */}
+      {/* Subtle top sheen highlight */}
       <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-white/10 to-transparent pointer-events-none" />
       {children}
     </motion.div>

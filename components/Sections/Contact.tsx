@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Mail, Phone, MapPin, Send, Check, Copy } from "lucide-react";
 import confetti from "canvas-confetti";
+import { Button } from "@/components/UI/Button";
 import { PORTFOLIO_DATA } from "@/lib/data";
 
 export default function Contact() {
@@ -38,16 +39,20 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 px-6 max-w-6xl mx-auto border-t border-glassBorder">
-      <div className="text-center mb-16">
-        <h2 className="text-xs font-mono uppercase tracking-widest text-primary mb-2">Get In Touch</h2>
-        <h3 className="text-3xl sm:text-4xl font-bold text-textMain">Let&apos;s Build Something Together</h3>
+    <section id="contact" className="py-24 px-6 max-w-5xl mx-auto border-t border-glassBorder">
+      <div className="flex flex-col items-center text-center mb-16">
+        <span className="text-xs font-mono uppercase tracking-widest text-primary mb-2">
+          Get In Touch
+        </span>
+        <h2 className="text-3xl sm:text-4xl font-bold text-textMain tracking-tight">
+          Let&apos;s Build Something Together
+        </h2>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
         {/* Info Cards */}
         <div className="lg:col-span-5 space-y-6">
-          <div className="glass-panel p-6 rounded-2xl border border-glassBorder space-y-6">
+          <div className="glass-surface p-6 rounded-2xl border border-glassBorder space-y-6">
             {/* Email Card */}
             <div className="flex items-center justify-between group">
               <div className="flex items-center gap-4">
@@ -105,7 +110,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="glass-panel p-6 rounded-2xl border border-glassBorder">
+          <div className="glass-surface p-6 rounded-2xl border border-glassBorder">
             <p className="text-xs text-textMuted leading-relaxed">
               ⚡ Open for Software Engineering roles, Frontend/Full-Stack internships, and AI collaboration opportunities.
             </p>
@@ -114,7 +119,7 @@ export default function Contact() {
 
         {/* Contact Form */}
         <div className="lg:col-span-7">
-          <form onSubmit={handleSubmit} className="glass-panel p-8 rounded-2xl border border-glassBorder space-y-6">
+          <form onSubmit={handleSubmit} className="glass-surface p-8 rounded-2xl border border-glassBorder space-y-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div>
                 <label className="block text-xs font-mono text-textMuted mb-2">NAME</label>
@@ -150,21 +155,16 @@ export default function Contact() {
                 className="w-full bg-bgSecondary border border-glassBorder rounded-xl px-4 py-3 text-sm text-textMain focus:outline-none focus:border-primary transition-colors resize-none"
               />
             </div>
-            <button
+
+            <Button
               type="submit"
+              variant="primary"
               disabled={submitted}
-              className="w-full py-3.5 bg-primary text-bgDark font-semibold rounded-xl text-sm hover:bg-primary/90 transition-all shadow-glow flex items-center justify-center gap-2 disabled:opacity-50"
+              className="w-full py-3.5"
+              icon={submitted ? <Check className="w-4 h-4 text-bgDark" /> : <Send className="w-4 h-4" />}
             >
-              {submitted ? (
-                <>
-                  <Check className="w-4 h-4 text-bgDark" /> Message Sent Successfully!
-                </>
-              ) : (
-                <>
-                  Send Message <Send className="w-4 h-4" />
-                </>
-              )}
-            </button>
+              {submitted ? "Message Sent Successfully!" : "Send Message"}
+            </Button>
           </form>
         </div>
       </div>

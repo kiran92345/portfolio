@@ -13,15 +13,15 @@ const iconMap: Record<string, any> = {
 
 export default function WhyHireMeAchievements() {
   return (
-    <section id="why-hire" className="py-24 px-6 bg-bgSecondary/20 border-t border-glassBorder">
-      <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-16">
-          <h2 className="text-xs font-mono uppercase tracking-widest text-primary mb-2">
+    <section id="why-hire" className="py-24 px-6 bg-bgSecondary/30 border-t border-glassBorder">
+      <div className="max-w-5xl mx-auto">
+        <div className="flex flex-col items-center text-center mb-16">
+          <span className="text-xs font-mono uppercase tracking-widest text-primary mb-2">
             Value Proposition
-          </h2>
-          <h3 className="text-3xl sm:text-4xl font-bold text-textMain">
+          </span>
+          <h2 className="text-3xl sm:text-4xl font-bold text-textMain tracking-tight">
             Why Hire Mudipalli Kiran Tej?
-          </h3>
+          </h2>
         </div>
 
         {/* 4 Pillar Grid */}
@@ -35,14 +35,14 @@ export default function WhyHireMeAchievements() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.1 }}
-                className="glass-panel p-6 rounded-2xl border border-glassBorder hover:border-primary/40 transition-all flex items-start gap-4"
+                className="glass-surface glass-surface-interactive p-6 rounded-2xl border border-glassBorder flex items-start gap-4"
               >
                 <div className="p-3 rounded-xl bg-primary/10 text-primary border border-primary/20 shrink-0">
-                  <IconComponent className="w-6 h-6" />
+                  <IconComponent className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-lg font-bold text-textMain mb-1">{item.title}</h4>
-                  <p className="text-sm text-textMuted leading-relaxed">{item.description}</p>
+                  <h3 className="text-lg font-bold text-textMain mb-1 tracking-tight">{item.title}</h3>
+                  <p className="text-xs text-textMuted leading-relaxed font-sans">{item.description}</p>
                 </div>
               </motion.div>
             );
@@ -50,20 +50,20 @@ export default function WhyHireMeAchievements() {
         </div>
 
         {/* Notable Achievements Banner */}
-        <div className="glass-panel p-8 rounded-2xl border border-glassBorder bg-gradient-to-r from-bgSecondary/60 via-bgDark to-bgSecondary/60">
+        <div className="glass-surface p-8 rounded-2xl border border-glassBorder bg-gradient-to-r from-bgSecondary/60 via-bgDark to-bgSecondary/60">
           <div className="flex items-center gap-3 mb-6">
-            <Award className="w-6 h-6 text-yellow-400" />
-            <h4 className="text-xl font-bold text-textMain">Key Milestones & Recognitions</h4>
+            <Award className="w-5 h-5 text-yellow-400" />
+            <h3 className="text-xl font-bold text-textMain tracking-tight">Key Milestones & Recognitions</h3>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {PORTFOLIO_DATA.achievements.map((achieve, idx) => (
               <div key={idx} className="space-y-2">
-                <div className="flex items-center gap-2 text-sm font-semibold text-primary">
+                <div className="flex items-center gap-2 text-xs font-semibold text-primary font-mono">
                   <Check className="w-4 h-4 text-success" />
                   <span>{achieve.title}</span>
                 </div>
-                <p className="text-xs text-textMuted leading-relaxed pl-6">
+                <p className="text-xs text-textMuted leading-relaxed pl-6 font-sans">
                   {achieve.description}
                 </p>
               </div>

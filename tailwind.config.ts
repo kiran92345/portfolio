@@ -10,42 +10,39 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bgDark: "#050816",
-        bgSecondary: "#0F172A",
+        bgDark: "#030712",
+        bgSecondary: "#0B0F19",
+        bgCard: "rgba(15, 23, 42, 0.4)",
         primary: "#38BDF8",
         accent: "#8B5CF6",
         success: "#22C55E",
         textMain: "#F8FAFC",
         textMuted: "#94A3B8",
-        glassBorder: "rgba(255, 255, 255, 0.08)",
+        glassBorder: "rgba(255, 255, 255, 0.07)",
+        glassBorderHover: "rgba(56, 189, 248, 0.35)",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],
         mono: ["var(--font-jetbrains)", "monospace"],
       },
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "glass-gradient":
-          "linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%)",
-      },
-      boxShadow: {
-        glass: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
-        glow: "0 0 25px -5px rgba(56, 189, 248, 0.3)",
-        "glow-accent": "0 0 25px -5px rgba(139, 92, 246, 0.3)",
+      animation: {
+        shimmer: "shimmer 2.5s linear infinite",
+        pulseGlow: "pulseGlow 4s ease-in-out infinite",
       },
       keyframes: {
-        pulseGlow: {
-          "0%, 100%": { opacity: "0.4" },
-          "50%": { opacity: "0.8" },
+        shimmer: {
+          "0%": { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
         },
-        float: {
-          "0%, 100%": { transform: "translateY(0px)" },
-          "50%": { transform: "translateY(-8px)" },
+        pulseGlow: {
+          "0%, 100%": { opacity: "0.4", transform: "scale(1)" },
+          "50%": { opacity: "0.8", transform: "scale(1.05)" },
         },
       },
-      animation: {
-        "pulse-glow": "pulseGlow 4s infinite ease-in-out",
-        float: "float 6s ease-in-out infinite",
+      boxShadow: {
+        glass: "0 8px 32px 0 rgba(0, 0, 0, 0.4)",
+        buttonGlow: "0 0 20px -3px rgba(56, 189, 248, 0.4)",
+        accentGlow: "0 0 25px -3px rgba(139, 92, 246, 0.35)",
       },
     },
   },
