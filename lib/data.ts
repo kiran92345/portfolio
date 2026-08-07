@@ -1,0 +1,118 @@
+export const PORTFOLIO_DATA = {
+  personal: {
+    name: "Mudipalli Kiran Tej",
+    title: "Computer Science Undergraduate | Web Developer",
+    location: "Chittoor, Andhra Pradesh",
+    email: "kirantejmudipalli923@gmail.com",
+    phone: "+91 8121692865",
+    github: "https://github.com/kiran92345",
+    linkedin: "https://linkedin.com/in/kiran-tej-a46728285",
+    bio: "Computer Science undergraduate with hands-on experience in building interactive web applications using JavaScript, Python, and modern UI/UX practices. Driven by an intense curiosity for AI systems and performant user interfaces.",
+  },
+  skills: [
+    { category: "Programming", name: "Python", level: 85, icon: "Terminal" },
+    { category: "Programming", name: "C", level: 80, icon: "Code" },
+    { category: "Frontend", name: "HTML5 / CSS3", level: 90, icon: "Layout" },
+    { category: "Frontend", name: "JavaScript", level: 85, icon: "FileCode" },
+    { category: "Tools", name: "GitHub / Git", level: 85, icon: "GitBranch" },
+    { category: "Tools", name: "VS Code", level: 90, icon: "Cpu" },
+    { category: "Concepts", name: "Data Structures", level: 75, icon: "Database" },
+    { category: "Concepts", name: "OOP Concepts", level: 80, icon: "Layers" },
+    { category: "Concepts", name: "Prompt Engineering", level: 85, icon: "Sparkles" },
+    { category: "Concepts", name: "UI/UX Basics", level: 80, icon: "Figma" },
+  ],
+  projects: [
+    {
+      id: "code-flow",
+      title: "CODE FLOW",
+      subtitle: "Online HTML/CSS/JS Compiler",
+      description: "A lightweight, real-time code editor enabling instant execution and live browser rendering with zero latency.",
+      tags: ["HTML", "CSS", "JavaScript", "Real-time Execution"],
+      liveUrl: "https://codeflowkt.lovable.app",
+      githubUrl: "https://github.com/kiran92345",
+      featured: true,
+    },
+    {
+      id: "doc-ai",
+      title: "DOC AI",
+      subtitle: "AI Health Assistant",
+      description: "AI-driven application that analyzes preliminary symptoms to identify diseases, generating personalized workout routines and dietary recommendations.",
+      tags: ["JavaScript", "Generative AI", "Prompt Logic", "UI Strategy"],
+      liveUrl: "https://doc-ai-copy-f82595ba.base44.app",
+      githubUrl: "https://github.com/kiran92345",
+      featured: true,
+    },
+  ],
+  education: [
+    {
+      degree: "B.Tech in Computer Science Engineering",
+      institution: "VEMU Institute of Technology",
+      period: "2023 – 2027",
+      score: "CGPA: 7.22",
+      location: "Andhra Pradesh",
+    },
+    {
+      degree: "Intermediate (MPC)",
+      institution: "Vijayam Junior College",
+      period: "2021 – 2023",
+      score: "Percentage: 74.5%",
+      location: "Chittoor",
+    },
+    {
+      degree: "Secondary School Certificate",
+      institution: "Vijayam The School",
+      period: "2011 – 2021",
+      score: "Percentage: 80%",
+      location: "Chittoor",
+    },
+  ],
+  certificates: [
+    { title: "Introduction to Prompt Engineering", issuer: "IBM", date: "2024" },
+    { title: "Python Programming", issuer: "HackerRank", date: "2024" },
+    { title: "C Programming", issuer: "HackerRank", date: "2024" },
+    { title: "Generative AI Tools", issuer: "Mentorly", date: "2024" },
+    { title: "Basics of UI/UX Strategy", issuer: "UniAthena", date: "2024" },
+  ],
+  stats: [
+    { label: "Projects Completed", value: "10+" },
+    { label: "Certifications Earned", value: "5" },
+    { label: "Academic CGPA", value: "7.22" },
+    { label: "Code Commit Count", value: "300+" },
+  ],
+  whyHireMe: [
+    {
+      title: "AI Integration & Prompt Engineering",
+      description: "Proficient in bridging AI models with modern user interfaces to create intelligent, user-centric web applications.",
+      icon: "Sparkles",
+    },
+    {
+      title: "Clean Code & Fast Prototyping",
+      description: "Strong command of modern frontend technologies, modular code structure, and rapid execution speed.",
+      icon: "Zap",
+    },
+    {
+      title: "Core CS Fundamentals",
+      description: "Solid theoretical and practical grasp of Data Structures, OOP, and software engineering methodologies.",
+      icon: "Cpu",
+    },
+    {
+      title: "Product-Minded Developer",
+      description: "Passionate about building software that addresses real human needs with slick UI/UX and seamless performance.",
+      icon: "Target",
+    },
+  ],
+  achievements: [
+    {
+      title: "IBM Certified Prompt Engineering Specialist",
+      description: "Validated mastery in crafting effective prompts, system instructions, and GenAI workflows.",
+    },
+    {
+      title: "HackerRank Verified in Python & C",
+      description: "Demonstrated technical competence in core programming and algorithmic logic.",
+    },
+    {
+      title: "Live Production App Deployments",
+      description: "Successfully built and deployed live platforms like CODE FLOW and DOC AI.",
+    },
+  ],
+};
