@@ -3,11 +3,20 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight, Download, Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/UI/Button";
+import Aurora from "@/components/UI/Aurora";
 import { PORTFOLIO_DATA } from "@/lib/data";
 
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-28 pb-20 px-6 overflow-hidden">
+      {/* Aurora Ambient Shader Wave Layer */}
+      <Aurora
+        colorStops={["#38BDF8", "#8B5CF6", "#6366F1"]}
+        amplitude={1}
+        blend={0.5}
+        speed={1.2}
+      />
+
       {/* Background Dot Matrix Pattern */}
       <div className="absolute inset-0 dot-grid-pattern pointer-events-none" />
 
